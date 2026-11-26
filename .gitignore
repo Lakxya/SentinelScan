@@ -39,6 +39,7 @@ htmlcov/
 
 # Environments
 .env
+.venv-pypi-test/
 .venv
 env/
 venv/
