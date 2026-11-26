@@ -21,7 +21,7 @@ Establish a clean, production-oriented architectural foundation for SentinelScan
 - **Unified Domain Models**:
   - `Location`: `file_path`, `start_line`, `end_line` (omits raw code snippets).
   - `Finding`: Dataclass with auto-computed 16-character SHA-256 `fingerprint` and `finding_id` (`FS-<hash>`), `severity`, `confidence`, `rule_id`, `resource_id`, `tags`, and `related_finding_ids`.
-  - `ScanResult` & `ScannerExecutionResult`: Aggregates target info, findings list, duration, and per-scanner execution statuses (`SUCCESS`, `UNAVAILABLE`, `FAILED`, `SKIPPED`).
+  - `ScanResult` & `ScannerEaxecutionResult`: Aggregates target info, findings list, duration, and per-scanner execution statuses (`SUCCESS`, `UNAVAILABLE`, `FAILED`, `SKIPPED`).
 - **Reporters**:
   - `ConsoleReporter`: Formats clean terminal output with discovery summary, scanner status indicators (`[OK]`, `[ERR]`, `[N/A]`), finding details, and execution timing.
   - `JsonReporter`: Formats machine-readable JSON output and executes recursive data sanitization (`sanitize_sensitive_data`).

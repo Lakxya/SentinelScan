@@ -75,13 +75,20 @@ SentinelScan provides security engineers, developers, and DevOps teams with a si
 
 ### Installation
 
-Clone the repository and install SentinelScan in editable mode:
+Install SentinelScan from PyPI:
+
+```bash
+pip install sentinelscan-cli
+```
+
+Or install from source in editable mode:
 
 ```bash
 git clone https://github.com/sentinelscan/sentinelscan.git
 cd SentinelScan
 pip install -e ".[dev]"
 ```
+
 
 ---
 
